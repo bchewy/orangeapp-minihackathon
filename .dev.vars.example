@@ -1,0 +1,11 @@
+# Local development environment variables
+# Copy this to .dev.vars and fill in your actual values
+
+# OpenAI API Key (already added to your AI Gateway)
+OPENAI_API_KEY=your-openai-api-key
+
+# Upstash Redis credentials (optional, for caching)
+# Get these from your Upstash Redis dashboard (REST API section)
+REDIS_URL=https://your-redis-endpoint.upstash.io
+REDIS_TOKEN=your-upstash-token
+

@@ -17,6 +17,10 @@
 	},
 	"observability": {
 		"enabled": true
+	},
+	"vars": {
+		"AI_GATEWAY_ACCOUNT_ID": "79f5f0f0efe59f3776d0225a781d2458",
+		"AI_GATEWAY_ID": "brianchew"
 	}
 	/**
 	 * Smart Placement
@@ -29,11 +33,6 @@
 	 * databases, object storage, AI inference, real-time communication and more.
 	 * https://developers.cloudflare.com/workers/runtime-apis/bindings/
 	 */
-	/**
-	 * Environment Variables
-	 * https://developers.cloudflare.com/workers/wrangler/configuration/#environment-variables
-	 */
-	// "vars": { "MY_VARIABLE": "production_value" }
 	/**
 	 * Note: Use secrets to store sensitive data.
 	 * https://developers.cloudflare.com/workers/configuration/secrets/
